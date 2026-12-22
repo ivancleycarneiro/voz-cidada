@@ -327,6 +327,14 @@ def build_html() -> str:
         <strong>Perfil Profissional</strong>
         linkedin.com/in/ivancley-carneiro-de-deus
       </div>
+      <div>
+        <strong>Repositório GitHub</strong>
+        <a href="https://github.com/ivancleycarneiro/voz-cidada" style="color:#a7f3d0;text-decoration:none;">github.com/ivancleycarneiro/voz-cidada</a>
+      </div>
+      <div>
+        <strong>Status do Projeto</strong>
+        Piloto Funcional (Dados Simulados)
+      </div>
     </div>
   </section>
 
@@ -491,7 +499,7 @@ def build_html() -> str:
 
   <h3>4.1 Estrutura do Repositório no GitHub</h3>
   <p>
-    O projeto foi organizado em pasta dedicada (<code>voz-cidada/</code>) com código limpo, <code>README.md</code> detalhado, <code>.gitignore</code> adequado e separação entre entradas, saídas, scripts auxiliares e documentação:
+    O código-fonte e a documentação do projeto estão publicados em <a href="https://github.com/ivancleycarneiro/voz-cidada" style="color:#047857;font-weight:600;">github.com/ivancleycarneiro/voz-cidada</a>, em pasta dedicada (<code>voz-cidada/</code>) com código limpo, <code>README.md</code> detalhado, <code>.gitignore</code> adequado e separação entre entradas, saídas, scripts auxiliares e documentação:
   </p>
   <ul>
     <li><code>src/components/ui</code>, <code>layout</code> e <code>features</code>: componentização modular (separando apresentação, navegação e regras).</li>
@@ -515,6 +523,7 @@ def build_html() -> str:
       <li><strong>Autenticação e Integridade:</strong> login cidadão único via <strong>Gov.br</strong> para impedir votos duplicados ou automatizados (bots).</li>
       <li><strong>Privacidade e Segurança (LGPD):</strong> anonimização do voto (separando quem votou de qual opção foi escolhida), HTTPS/criptografia e proteção contra abuso.</li>
       <li><strong>Inclusão Presencial e Digital:</strong> integração com recursos de acessibilidade (leitores de tela/VLibras) e pontos de apoio assistidos para idosos em associações de bairro.</li>
+      <li><strong>Geolocalização Cidadã:</strong> registro e acompanhamento de problemas urbanos (iluminação, buracos, acessibilidade, saúde) georreferenciados no mapa pela própria população.</li>
       <li><strong>Governança Orçamentária:</strong> uso consultivo formalmente conectado aos instrumentos públicos (PPA, LDO e LOA), com painel de acompanhamento da execução das obras escolhidas.</li>
     </ul>
   </div>
