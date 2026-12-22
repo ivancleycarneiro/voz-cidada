@@ -1,0 +1,12 @@
+.env
+.env.*
+agent/.env
+!.env.example
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db
