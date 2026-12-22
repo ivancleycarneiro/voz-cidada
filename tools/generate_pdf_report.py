@@ -332,8 +332,8 @@ def build_html() -> str:
         <a href="https://github.com/ivancleycarneiro/voz-cidada" style="color:#a7f3d0;text-decoration:none;">github.com/ivancleycarneiro/voz-cidada</a>
       </div>
       <div>
-        <strong>Status do Projeto</strong>
-        Piloto Funcional (Dados Simulados)
+        <strong>Publicação no LinkedIn</strong>
+        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7541221865676230656/" style="color:#a7f3d0;text-decoration:none;">Ver post oficial publicado</a>
       </div>
     </div>
   </section>
@@ -510,9 +510,13 @@ def build_html() -> str:
     <li><code>outputs/</code>: evidências visuais e relatório final compilado.</li>
   </ul>
 
-  <h3>4.2 Estratégia de Divulgação no LinkedIn</h3>
+  <h3>4.2 Publicação Realizada no LinkedIn</h3>
   <p>
-    Conforme as orientações da Fase 3, foi preparado um texto de publicação para o LinkedIn contando a história real que originou o projeto (a conversa com a filha sobre gastos com shows privados versus investimentos essenciais), destacando o propósito social, a arquitetura Web + Mobile simultânea e convidando a rede — incluindo colegas, professores e profissionais de tecnologia e gestão pública — a testar a ideia e enviar sugestões de melhoria.
+    Conforme as orientações da Fase 3, o projeto foi publicado no LinkedIn contando a reflexão que originou a ideia (altos gastos com shows privados em cidades com carência de estrutura básica), apresentando a proposta de enquetes temporárias para aproximar cidadãos e gestão municipal, as telas reais do aplicativo (Web + Mobile simultâneo, resultados e Dark Mode) e o convite à comunidade para sugerir evoluções como geolocalização de problemas urbanos:
+  </p>
+  <p style="margin-bottom:8px;">
+    <strong>Link da publicação:</strong>
+    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7541221865676230656/" style="color:#047857;font-weight:600;word-break:break-all;">https://www.linkedin.com/feed/update/urn:li:activity:7541221865676230656/</a>
   </p>
 
   <h3>4.3 Evolução Futura (Requisitos para Produção Municipal)</h3>
